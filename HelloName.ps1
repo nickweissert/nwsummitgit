@@ -1,1 +1,5 @@
-Write-host "Hello, $(read-host)!"
+function helloname($name = "World"){
+    Write-host "Hello, $name!"
+}
+
+helloname
